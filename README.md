@@ -59,10 +59,6 @@ Essa estrutura facilita comparacoes entre periodos e deixa o modelo mais adequad
 
 ## Preview
 
-### Dashboard
-
-![Dashboard DRE](assets/dashboard-dre.png)
-
 ### Modelagem no Power BI
 
 ![Modelagem Power BI](assets/modelagem-powerbi.png)
